@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="bo_le_o_wa_er.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+            
+            <Label Text="Kalkulator zapot. na wode" FontSize="30"/>
+            
+            <Entry x:Name="tlustosc" Placeholder="Waga(kg)"/>
+            
+            <Label Text="Intensywnosc aktywnosci fizycznej"/>
+            <RadioButton Content="Niska" x:Name="Niska" GroupName="aktywnosc"/>
+            <RadioButton Content="Średnia" x:Name="Średnia" GroupName="aktywnosc"/>
+            <RadioButton Content="Wysoka" x:Name="Wysoka" GroupName="aktywnosc"/>
+            
+            <Button Text="Oblicz" Clicked="Kalkulator" HorizontalOptions="Fill" />
+
+            <Label x:Name="Wynik" FontSize="20" HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
